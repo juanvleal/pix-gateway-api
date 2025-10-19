@@ -1,0 +1,15 @@
+.husky
+.idea
+docker
+generator
+.env.example
+.eslintrc.js
+.gitignore
+.prettierrc
+README.md
+node_modules
+*-lock
+*.lock
+**/*spec.ts
+test
+dist
